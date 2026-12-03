@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03T12:25:58.270Z",
+  "browser": "Installed Microsoft Edge / headless / Windows",
+  "checks": [
+    "Page loads with branded title",
+    "Four supplied artworks load, lightbox selects each image, keyboard navigation and zoom reset",
+    "Color, material, aero and undo/redo",
+    "Configuration persistence and comparison",
+    "WebGL rendering, six environments, engineering views and carbon shader",
+    "Canvas photo export",
+    "Validation, review and fictional reservation confirmation",
+    "Accessible settings dialog and reduced motion",
+    "Lazy arcade loads, pauses and resets",
+    "Nine viewport widths without page overflow; mobile menu and Escape",
+    "Desktop/mobile screenshots and system reduced motion",
+    "WebGL failure retains artwork and functional configuration",
+    "No application exceptions or console errors in normal rendering"
+  ],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "browser": "Headless Microsoft Edge on Windows",
+  "date": "2026-12-03T12:27:43.461Z",
+  "checks": [
+    "Actual tyre/rim/disc rotation on Z axle; stationary caliper; underlying website inert",
+    "GPU smoke active during burnout",
+    "Full cinematic completes; renderer disposed; website restored without console errors",
+    "Session memory skips full intro on reload",
+    "Settings replay and immediate Escape cleanup",
+    "Mobile framing and immediate skip",
+    "Reduced motion uses short brand fade without WebGL",
+    "Unsupported WebGL retains independent rotating SVG wheel fallback",
+    "Failed module and image loading never trap visitors",
+    "WebGL context loss switches to layered wheel fallback and releases GPU resources",
+    "Sound is muted by default; explicit gesture enables and disables synthesis"
+  ],
+  "frameMetrics": {
+    "frames": 166,
+    "averageFrameMs": 17.172289156635482,
+    "particles": 150
+  }
+}

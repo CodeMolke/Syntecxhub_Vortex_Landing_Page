@@ -1,0 +1,3 @@
+﻿import {test} from 'node:test';import assert from 'node:assert/strict';import {ignitionFrame,smooth} from '../src/ignition-timeline.js';
+test('ignition wheel accelerates continuously on the axle',()=>{const a=ignitionFrame(1.2),b=ignitionFrame(2),c=ignitionFrame(3);assert(a.angle<b.angle&&b.angle<c.angle);assert(a.rpm<b.rpm&&b.rpm<c.rpm);assert.equal(ignitionFrame(0).angle,0);});
+test('cinematic stages and transitions stay bounded',()=>{for(let t=0;t<7;t+=.05){const f=ignitionFrame(t);for(const key of ['burn','pull','launch','reveal','light'])assert(f[key]>=0&&f[key]<=1);}assert.equal(ignitionFrame(2.5).chapter,'V12 IGNITION');assert.equal(ignitionFrame(6).reveal,1);assert.equal(ignitionFrame(0).burn,0);assert.equal(smooth(-1),0);assert.equal(smooth(2),1);});
